@@ -1,1 +1,1 @@
-# Query - Retrieve data
+# Get - Query data
